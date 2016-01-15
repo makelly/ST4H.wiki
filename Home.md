@@ -1,4 +1,4 @@
-*Welcome to the ST4H wiki!*
+**Welcome to the ST4H wiki!**
 
 [Conferences](http://github.com/makelly/ST4H/wiki/Conferences)
 
