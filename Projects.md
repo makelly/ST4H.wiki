@@ -1,0 +1,4 @@
+## A list of projects related to semantic technologies (general and health specific)
+
+### The Yosemite Project
+The <a href="http://yosemiteproject.org/" target="blank_">Yosemite Project</a> is a collaborative effort to achieve semantic interoperability of all structured healthcare information, using RDF as a universal information representation.  It is a follow-up to the Yosemite Manifesto -- a position statement issued by participants of the 2013 workshop on RDF as a Universal Healthcare Exchange Language, held at the Semantic Technology and Business Conference, in response to the 2010 PCAST report's call for a universal exchange language for healthcare information.  The Yosemite Manifesto identifies RDF as the "best available candidate" to meet this need, and has been signed by over 100 healthcare and technology experts since it was issued.
