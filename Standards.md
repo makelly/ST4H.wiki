@@ -6,4 +6,7 @@ A standard is considered to be a specification that has been endorsed by a recog
 
 [RDF File Formats](http://github.com/makelly/ST4H/wiki/RDF-File-Formats)
 
+### GRDDL
+A markup format for Gleaning Resource Descriptions from Dialects of Languages. Enables the extraction of RDF triples out of XML documents.
 
+<a href="http://www.w3.org/TR/grddl/" target="blank_">Gleaning Resource Descriptions from Dialects of Languages (GRDDL)</a> - W3C Recommendation 11 September 2007.
