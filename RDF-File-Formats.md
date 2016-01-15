@@ -1,5 +1,8 @@
 ## RDF File Formats
-These standards refer to serialisation 
+These standards refer to serialisation formats for writing and reading RDF to files.
+
+There are many other specifications for RDF serialisation, but these have not been endorsed as a standard.
+
 ### Turtle
 <a href="http://www.w3.org/TR/turtle/" target="blank_">RDF 1.1 Turtle Terse RDF Triple Language</a> - W3C Recommendation 25 February 2014.
 
