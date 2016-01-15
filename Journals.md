@@ -1,4 +1,4 @@
-## A list of journals related to Semantic Technologies (general and health specific)
+## A list of journals related to semantic technologies (general and health specific)
 
 ### Journal of Biomedical Semantics
 The <a href="http://www.jbiomedsem.com/" target="blank_">Journal of Biomedical Semantics</a> addresses issues of semantic enrichment and semantic processing in the biomedical domain. The scope of the journal covers two main areas:
