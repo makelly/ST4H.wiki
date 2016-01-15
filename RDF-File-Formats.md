@@ -1,5 +1,5 @@
 ## RDF File Formats
-These standards refer to serialisation formats for writing and reading RDF to files.
+These standards refer to serialisation formats for writing and reading RDF to/from files.
 
 There are many other specifications for RDF serialisation, but these have not been endorsed as a standard.
 
@@ -27,3 +27,7 @@ The MIME type of N3 is `text/n3`. The character encoding of N3 is always UTF-8.
 <a href="http://www.w3.org/TR/rdf-syntax-grammar/" target="blank_">RDF 1.1 XML Syntax</a> - W3C Recommendation 25 February 2014.
 
 The MIME type of RDF/XML is `application/rdf+xml`.
+
+### JSON-LD
+<a href="http://www.w3.org/TR/json-ld/" target="blank_">JSON-LD 1.0 A JSON-based Serialization for Linked Data</a> - W3C Recommendation 16 January 2014.
+
