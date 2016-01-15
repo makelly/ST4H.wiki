@@ -9,3 +9,6 @@ Its goals are:
 * Maturation of strategies for fruitfully combining the Social Web paradigms with semantic knowledge representation techniques
 
 AKSW is committed to the free software, open source, open access and open knowledge movements.
+
+### Open Knowledge
+<a href="http://okfn.org/" target="blank_">Open Knowledge</a> is a worldwide non-profit network of people passionate about openness, using advocacy, technology and training to unlock information and enable people to work with it to create and share knowledge.
