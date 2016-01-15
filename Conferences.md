@@ -7,5 +7,5 @@ ISWC is a annual academic conference and the premier international forum, for th
 * [ISWC2014 - Trentino, Italy](http://iswc2014.semanticweb.org/)
 * [ISWC2013 - Sydney, Australia](http://iswc2013.semanticweb.org/)
 
-### Semantic Web Applications and Tools for Life Sciences ([SWAT4LS](http://www.swat4ls.org/)) International Conference
-Since 2008, the SWAT4LS Workshop has provided a platform for the presentation and discussion of the benefits and limits of applying Web-based information systems and semantic technologies in the domains of health care and life sciences.
+### Semantic Web Applications and Tools for Life Sciences (SWAT4LS) International Conference
+Since 2008, the [SWAT4LS](http://www.swat4ls.org/) Workshop has provided a platform for the presentation and discussion of the benefits and limits of applying Web-based information systems and semantic technologies in the domains of health care and life sciences.
