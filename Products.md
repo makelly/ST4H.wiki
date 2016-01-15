@@ -1,0 +1,1 @@
+## A list of products related to semantic technologies (general and health specific)
