@@ -1,1 +1,1 @@
-A list of journals
+A list of journals related to Semantic Technologies (general and Health specific):
