@@ -6,4 +6,6 @@
 
 [Organisations and Groups](http://github.com/makelly/ST4H/wiki/Organisations-Groups)
 
+[Projects](http://github.com/makelly/ST4H/wiki/Projects)
+
 [Standards](http://github.com/makelly/ST4H/wiki/Standards)
