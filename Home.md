@@ -1,5 +1,4 @@
-Welcome to the ST4H wiki!
-
-Journals
+*Welcome to the ST4H wiki!*
 
 [Conferences](http://github.com/makelly/ST4H/wiki/Conferences)
+
