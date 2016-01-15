@@ -16,3 +16,9 @@ The MIME type of N-Triples is application/n-triples. The character encoding of N
 N-Quads extends N-Triples with an optional context value. <a href="http://www.w3.org/TR/n-quads/" target="blank_">RDF 1.1 N-Quads A line-based syntax for RDF datasets</a> - W3C Recommendation 25 February 2014.
 
 The MIME type of N-Quads is application/n-quads. The character encoding of N-Quads is always UTF-8.
+
+### Notation3
+Turtle is a simplified, RDF-only subset of Notation3 or N3. <a href="http://www.w3.org/TeamSubmission/n3/" target="blank_">Notation3 (N3): A readable RDF syntax</a> - W3C Team Submission 28 March 2011.
+
+The MIME type of N3 is text/n3. The character encoding of N3 is always UTF-8.
+ 
