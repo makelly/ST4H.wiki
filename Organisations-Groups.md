@@ -1,4 +1,4 @@
-## A list of organisations and groups related to Semantic Technologies (general and health specific)
+## A list of organisations and groups related to semantic technologies (general and health specific)
 
 ### Agile Knowledge Engineering and Semantic Web (AKSW)
 The Research Group Agile Knowledge Engineering and Semantic Web (<a href="http://aksw.org/" target="blank_">AKSW</a>) is hosted by the Chair of Business Information Systems (BIS) of the Institute of Computer Science (IfI) / University of Leipzig as well as the Institute for Applied Informatics (InfAI).
