@@ -1,1 +1,1 @@
-A list of journals related to Semantic Technologies:
+A list of standards related to Semantic Technologies:
