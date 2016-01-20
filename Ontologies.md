@@ -1,5 +1,10 @@
 ## Ontologies
 
+### RDF Schema
+<a href="https://www.w3.org/TR/rdf-schema/" target="blank_">RDF Schema 1.1</a> - W3C Recommendation 25 February 2014.
+
+RDF Schema provides a data-modelling vocabulary for RDF data. RDF Schema is an extension of the basic RDF vocabulary.
+
 ### RDF Data Cube Vocabulary
 <a href="http://www.w3.org/TR/vocab-data-cube/" target="blank_">The RDF Data Cube Vocabulary</a> - W3C Recommendation 16 January 2014.
 
